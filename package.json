@@ -1,5 +1,5 @@
 {
-  "name": "gbstudio-claude-mcp",
+  "name": "@iflow-mcp/eoinjordan-gbstudio-claude-mcp",
   "mcpName": "io.github.eoinjordan/gbstudio-claude-mcp",
   "version": "1.0.6",
   "description": "Claude MCP server for GB Studio project manipulation.",
@@ -36,7 +36,7 @@
     "node": ">=16.0.0"
   },
   "bin": {
-    "gbstudio-claude-mcp": "./dist/index.js"
+    "iflow-mcp_eoinjordan-gbstudio-claude-mcp": "./dist/index.js"
   },
   "clawdbot": {
     "extensions": [
